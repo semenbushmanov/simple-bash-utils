@@ -1,2 +1,2 @@
-# simple-bash-utils
+# SimpleBashUtils
 School21 edicational project (cat and grep utilities)
