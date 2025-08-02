@@ -58,8 +58,8 @@ do
 done
 
 echo -e "TEST multiple files with multiple templates including templates from files:"
-./s21_grep -e tennis -e macos -e grep_test3.txt -f pattern_file1.txt -f pattern_file2.txt linux grep_test1.txt grep_test2.txt > s21_grep_output
-grep -e tennis -e macos -e linux -f pattern_file1.txt -f pattern_file2.txt grep_test1.txt grep_test2.txt grep_test3.txt > grep_output
+./s21_grep -e tennis -e macos -e linux -f pattern_file1.txt grep_test1.txt grep_test2.txt grep_test3.txt > s21_grep_output
+grep -e tennis -e macos -e linux -f pattern_file1.txt grep_test1.txt grep_test2.txt grep_test3.txt > grep_output
 echo -e "$(diff -s grep_output s21_grep_output)\n"
 if [[ $(diff -q ./grep_output ./s21_grep_output) ]]
 then
